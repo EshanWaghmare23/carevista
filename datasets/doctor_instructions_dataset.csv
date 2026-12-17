@@ -1,0 +1,6 @@
+doctor_name,category,title,instruction_text,priority,is_completed,due_date
+Dr. Vikram Mehta (Internal Medicine),Medicine,Take Iron Supplement with Vitamin C,Take prescribed ferrous ascorbate tablet after breakfast with orange or lemon water; avoid coffee/tea for 1 hour.,High,False,2026-12-20
+Dr. Vikram Mehta (Internal Medicine),Diet,Increase Soluble Fiber & Leafy Greens,"Include oats, flaxseeds, spinach, and pulses daily while reducing deep-fried snacks to support healthy cholesterol.",Medium,True,2026-12-18
+Dr. Ananya Ray (Physiotherapy),Exercise,Gentle Brisk Walking & Posture Care,Perform 20-30 minutes of comfortable low-impact walking 5 days/week and hourly shoulder roll stretches.,Medium,False,2026-12-22
+Dr. R. Kulkarni (Endocrinology),Follow-up,Repeat Vitamin D & TSH Re-evaluation,Schedule fasting morning blood work after 8 weeks of supplementation to reassess TSH and 25-OH Vitamin D.,Low,False,2027-01-15
+Dr. Ananya Ray (Physiotherapy),General Care,Hydration & Desk Ergonomics,Drink 2.5L water daily and keep computer monitor at eye level to ease cervical tightness.,Low,False,2026-12-19

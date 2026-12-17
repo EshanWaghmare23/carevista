@@ -1,0 +1,4 @@
+doctor_name,specialty,hospital_clinic,appointment_date,appointment_time,purpose,status,questions_for_doctor,followup_notes
+Dr. Vikram Mehta,Internal Medicine,"CareVista Apex Clinic, Suite 402",2026-12-22,11:00:00,CBC Hemoglobin & Lipid Panel Follow-up,Scheduled,1. Has hemoglobin improved sufficiently? 2. Should diet changes continue?,Bring recent printed CBC report
+Dr. Ananya Ray,Physiotherapy,Metro Mobility & Wellness Center,2026-12-28,16:30:00,Postural Alignment & Lower Back Mobility Review,Scheduled,Are wall push-ups and chair squats appropriate to maintain?,Review daily walking progress
+Dr. R. Kulkarni,Endocrinology,City Endocrine Associates,2027-01-18,10:15:00,Thyroid TSH & Vitamin D Re-check,Scheduled,Check Vitamin D repletion progress.,Fasting blood test 2 days prior

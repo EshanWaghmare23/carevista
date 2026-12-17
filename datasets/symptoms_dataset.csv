@@ -1,0 +1,6 @@
+symptom_name,severity,logged_at,notes,body_location,duration
+Mild Afternoon Fatigue,4,2026-12-16T15:30:00Z,"Mild sluggishness after lunch, eased with hydration.",General,2 hours
+Lower Back Stiffness,3,2026-12-15T08:15:00Z,Noticed morning tightness after prolonged sitting; improved after stretches.,Lower Back,35 mins
+Tension Headache,2,2026-12-14T18:00:00Z,Screen strain after work; resolved after dark rest.,Forehead,40 mins
+Mild Calf Tightness,2,2026-12-13T19:20:00Z,Post-walk tightness; relieved after standing wall calf stretch.,Calves,20 mins
+Light Dizziness Standing Up Quickly,3,2026-12-11T07:10:00Z,Temporary lightheadedness on waking; resolved by sitting slowly.,General,5 mins
